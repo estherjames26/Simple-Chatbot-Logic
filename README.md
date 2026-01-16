@@ -1,0 +1,1 @@
+This code shows example chatbot logic for a support bot. It allows the user to enter a question and from that, the bot will find the keywords in the question and then call the relevant function for the user's question. This code shows the functions of email updating, document retrieval, and status query.
