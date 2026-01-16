@@ -63,7 +63,7 @@ def handle_status_query():
 #----------------------------------Main ChatBot------------------------
 def support_bot():
     print("---Now talking with Support Chatbot---")
-    query=input("[Bot]How can I help you?(email, document, status):").lower()
+    query=input("[Bot]: How can I help you?(email, document, status):").lower()
         # Match user input to predefined intents
     if "email" in query:
         handle_email_update()
@@ -77,4 +77,5 @@ def support_bot():
 
 
 if __name__ == "__main__":
+
     support_bot()
